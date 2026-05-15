@@ -1,6 +1,7 @@
 # Google Solution Challenge 2026 - Build with AI
 
 Team `Karsus's Codex` :
+- Anurag Jyoti
 - Shaurya Pandit
 - Debjeet Singha
 - Debojit Roy
